@@ -20,6 +20,7 @@ func main() {
 	// Command line flags
 	serverMode := flag.Bool("server", false, "Run in HTTP server mode")
 	ingestFile := flag.String("ingest", "", "Path to a file to ingest")
+	courseManifest := flag.String("course-manifest", "", "Path to a course manifest JSON file to import")
 	notebookName := flag.String("notebook", "", "Notebook name (for ingest)")
 	version := flag.Bool("version", false, "Show version information")
 	flag.Parse()
@@ -81,6 +82,10 @@ func main() {
 			*notebookName = "Default Notebook"
 		}
 		runIngestMode(ctx, cfg, *ingestFile, *notebookName)
+
+	case *courseManifest != "":
+		// Course manifest mode
+		runCourseManifestMode(ctx, cfg, *courseManifest, *notebookName)
 
 	default:
 		printUsage()
@@ -177,6 +182,7 @@ func printUsage() {
 	fmt.Println("\nOptions:")
 	fmt.Println("  -server          Start the web server")
 	fmt.Println("  -ingest <file>   Ingest a file into the vector store")
+	fmt.Println("  -course-manifest <file>  Import a course manifest and its sources")
 	fmt.Println("  -notebook <name> Notebook name for ingest (default: 'Default Notebook')")
 	fmt.Println("  -version         Show version information")
 	fmt.Println("\nExamples:")

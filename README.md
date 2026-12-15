@@ -295,3 +295,10 @@ Apache License 2.0 - see [LICENSE](./LICENSE) for details.
 
 **Notex** - A privacy-first, open-source alternative to NotebookLM
 https://github.com/smallnest/notex
+
+## UPM course workflow
+
+This fork includes a Spanish course manifest and an educational podcast prompt for
+`Inteligencia Artificial, Competencia y Regulación (edición 3)`. See
+[`docs/UPM_COURSE.md`](docs/UPM_COURSE.md) and
+[`courses/upm-ia-competencia-regulacion-ed3.json`](courses/upm-ia-competencia-regulacion-ed3.json).

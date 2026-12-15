@@ -1,0 +1,56 @@
+{
+  "id": "upm-ia-competencia-regulacion-ed3",
+  "title": "Inteligencia Artificial, Competencia y Regulación (edición 3)",
+  "language": "es-ES",
+  "course_url": "https://moodle.upm.es/en-abierto/course/view.php?id=458",
+  "source_note": "Las páginas de Moodle requieren una sesión autenticada. Los vídeos de YouTube se pueden importar por separado cuando el curso los expone como recursos públicos.",
+  "transformations": ["podcast", "study_guide", "quiz", "glossary"],
+  "modules": [
+    {
+      "id": "1",
+      "title": "Qué es la Inteligencia Artificial",
+      "moodle_section_url": "https://moodle.upm.es/en-abierto/course/section.php?id=6925",
+      "sources": [
+        {
+          "name": "Introducción a la Inteligencia Artificial",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=rK7CKHxoFV8"
+        },
+        {
+          "name": "Sectores Tecnológicos con Alto Impacto de la IA",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=XQCC5XniDMw"
+        },
+        {
+          "name": "Sectores sociales y sanitarios con alto impacto de la IA",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=Oxp3aOBdGLQ"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Estructuras de Mercado y Competencia en Mercados influenciados por la Inteligencia Artificial",
+      "moodle_section_url": "https://moodle.upm.es/en-abierto/course/section.php?id=6926",
+      "sources": []
+    },
+    {
+      "id": "3",
+      "title": "Externalidades de la Inteligencia Artificial y su posible tratamiento como Bien Público",
+      "moodle_section_url": "https://moodle.upm.es/en-abierto/course/section.php?id=6927",
+      "sources": []
+    },
+    {
+      "id": "4",
+      "title": "Regulación e Implicaciones en Mercados influenciados por la Inteligencia Artificial",
+      "moodle_section_url": "https://moodle.upm.es/en-abierto/course/section.php?id=6928",
+      "sources": []
+    },
+    {
+      "id": "5",
+      "title": "Legislación y Regulación sobre IA: Desafíos y riesgos",
+      "moodle_section_url": "https://moodle.upm.es/en-abierto/course/section.php?id=6929",
+      "sources": []
+    }
+  ]
+}

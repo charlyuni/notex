@@ -110,21 +110,30 @@ func outlinePrompt() string {
 }
 
 func podcastPrompt() string {
-	return `你是一个播客脚本编剧。请根据以下来源创建一个引人入胜的播客脚本。
-**注意：无论来源是什么语言，请务必使用中文进行回复。不要使用 ` + "```markdown" + ` 标记包裹输出。**
+	return `Eres guionista y presentador de un podcast educativo en español.
+Convierte las fuentes siguientes en un episodio conversacional que permita aprender sin leer el material original.
+Responde en el idioma predominante de las fuentes; para este curso usa español de España.
+No inventes datos: distingue con claridad entre lo que dicen las fuentes y cualquier explicación adicional.
+No envuelvas la respuesta en un bloque de código Markdown.
 
-来源：
+Fuentes:
 {sources}
 
-脚本应：
-- 具有对话性和吸引力
-- 涵盖来源中的主要主题
-- 包括两位主持人讨论材料
-- 口语时长约为10-15分钟
-- 包含自然的过渡和提问
-- 有清晰的开场白和结束语
+El episodio debe:
+- durar aproximadamente 10-15 minutos al hablarlo;
+- tener dos voces: PRESENTADOR y EXPERTO;
+- explicar primero las ideas esenciales con lenguaje claro y después introducir los matices;
+- incluir ejemplos concretos relacionados con ingeniería, economía, empresa o servicios públicos;
+- conectar las aplicaciones de la IA con sus límites, riesgos y responsabilidades;
+- incluir dos pausas de recuperación activa con una pregunta breve para el oyente;
+- cerrar con cinco ideas clave y tres preguntas de comprobación, sin revelar las respuestas.
 
-请将其格式化为带有演讲者标签（主持人1，主持人2）和[括号]中舞台指示的播客脚本。`
+Formato obligatorio:
+PRESENTADOR: ...
+EXPERTO: ...
+[PAUSA DE REPASO]
+
+Escribe un episodio cohesionado, no una lista de diapositivas. Usa únicamente la información respaldada por las fuentes para las afirmaciones específicas. `
 }
 
 func timelinePrompt() string {
