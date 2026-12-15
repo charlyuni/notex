@@ -7,6 +7,7 @@ Este fork incluye un manifiesto inicial para el curso **Inteligencia Artificial,
 - Los tres vídeos públicos del Módulo 1 están registrados en `courses/upm-ia-competencia-regulacion-ed3.json`.
 - Notex puede extraer sus subtítulos mediante `yt-dlp` al añadir sus URLs como fuentes.
 - La transformación `podcast` está preparada para producir un episodio educativo en español, con dos voces de guion y pausas de repaso.
+- En macOS, `tools/render_podcast_macos.py` convierte un guion `PRESENTADOR`/`EXPERTO` en un archivo `.m4a` usando voces locales, sin enviar el contenido a un servicio externo.
 - Cada módulo puede generar también una guía de estudio, un glosario y un cuestionario.
 
 ## Límite de Moodle
@@ -31,4 +32,6 @@ Así evitamos almacenar secretos de la cuenta y mantenemos el control sobre los 
 
 El importador de manifiestos ya está disponible mediante la opción
 `-course-manifest`. La siguiente pieza será la generación de audio, comenzando por
-una salida local configurable para no depender de una API de pago.
+una salida local configurable para no depender de una API de pago. El primer
+episodio de prueba del Módulo 1 se generó en `data/podcasts/`, una carpeta local
+excluida del repositorio.
