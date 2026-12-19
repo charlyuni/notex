@@ -32,7 +32,43 @@
       "id": "2",
       "title": "Estructuras de Mercado y Competencia en Mercados influenciados por la Inteligencia Artificial",
       "moodle_section_url": "https://moodle.upm.es/en-abierto/course/section.php?id=6926",
-      "sources": []
+      "sources": [
+        {
+          "name": "Monopolio",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=KBc1aIWDsCw"
+        },
+        {
+          "name": "Cartel",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=dUGbVTD60ys"
+        },
+        {
+          "name": "Competencia monopolística",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=-CNtVkzE3g8"
+        },
+        {
+          "name": "Oligopolio de Cournot",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=oGvDEflJaDI"
+        },
+        {
+          "name": "Oligopolio de Bertrand",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=HKw1fm_uLOI"
+        },
+        {
+          "name": "Oligopolio de Stackelberg",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=GRhDA7wM1Ek"
+        },
+        {
+          "name": "Sesión en streaming del Módulo 2",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=WkLIrNmLmOc"
+        }
+      ]
     },
     {
       "id": "3",
