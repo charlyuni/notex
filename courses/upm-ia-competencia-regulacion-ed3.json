@@ -74,7 +74,29 @@
       "id": "3",
       "title": "Externalidades de la Inteligencia Artificial y su posible tratamiento como Bien Público",
       "moodle_section_url": "https://moodle.upm.es/en-abierto/course/section.php?id=6927",
-      "sources": []
+      "sources": [
+        {
+          "name": "Externalidades de la IA",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=qSRNJHoyHuI"
+        },
+        {
+          "name": "Regulación de la IA: Externalidades e Internalización",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=l91qZexlbDk"
+        },
+        {
+          "name": "La IA como Bien Público: Un Enfoque Económico",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=JcGLmRPqziw"
+        },
+        {
+          "name": "Sesión en streaming del Módulo 3",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=WkLIrNmLmOc",
+          "note": "El vídeo está registrado como referencia, pero no ofrece subtítulos públicos en español para el procesamiento automático."
+        }
+      ]
     },
     {
       "id": "4",

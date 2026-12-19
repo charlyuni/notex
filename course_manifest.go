@@ -35,6 +35,7 @@ type CourseSource struct {
 	Name string `json:"name"`
 	Type string `json:"type"`
 	URL  string `json:"url"`
+	Note string `json:"note"`
 }
 
 func runCourseManifestMode(ctx context.Context, cfg backend.Config, manifestPath, notebookPrefix string) {
@@ -113,6 +114,7 @@ func runCourseManifestMode(ctx context.Context, cfg backend.Config, manifestPath
 					"course_manifest": manifest.ID,
 					"module_id":       module.ID,
 					"module_title":    module.Title,
+					"source_note":     courseSource.Note,
 				},
 			}
 			if err := store.CreateSource(ctx, source); err != nil {
