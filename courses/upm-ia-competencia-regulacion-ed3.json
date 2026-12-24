@@ -102,7 +102,14 @@
       "id": "4",
       "title": "Regulación e Implicaciones en Mercados influenciados por la Inteligencia Artificial",
       "moodle_section_url": "https://moodle.upm.es/en-abierto/course/section.php?id=6928",
-      "sources": []
+      "sources": [
+        {
+          "name": "Discusión de Aplicación de Medidas Regulatorias",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=qGN45SS-fnk",
+          "note": "Vídeo público enlazado desde Moodle; el resto de materiales del módulo se desbloquea secuencialmente tras completar los cuestionarios."
+        }
+      ]
     },
     {
       "id": "5",
