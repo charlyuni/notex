@@ -108,6 +108,11 @@
           "type": "youtube",
           "url": "https://www.youtube.com/watch?v=qGN45SS-fnk",
           "note": "Vídeo público enlazado desde Moodle; el resto de materiales del módulo se desbloquea secuencialmente tras completar los cuestionarios."
+        },
+        {
+          "name": "El Impacto de la IA en el Futuro de las Empresas",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=mMMB5d6g9mU"
         }
       ]
     },
