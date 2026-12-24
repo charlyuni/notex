@@ -125,7 +125,23 @@
       "id": "5",
       "title": "Legislación y Regulación sobre IA: Desafíos y riesgos",
       "moodle_section_url": "https://moodle.upm.es/en-abierto/course/section.php?id=6929",
-      "sources": []
+      "sources": [
+        {
+          "name": "El Sesgo Algorítmico",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=yaprwPDTn2s"
+        },
+        {
+          "name": "IA en la Creación normativa",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=LsS7ETN0xow"
+        },
+        {
+          "name": "Riesgos de la Reglamentación en materia de IA",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=oi0yhzbpS2k"
+        }
+      ]
     }
   ]
 }
